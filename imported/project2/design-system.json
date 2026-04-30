@@ -1,0 +1,48 @@
+{
+  "projectId": "5962683695389635477",
+  "title": "Editor Portfolio & Marketplace",
+  "designSystem": "Creative Editorial System",
+  "colorMode": "LIGHT",
+  "headlineFont": "NEWSREADER",
+  "bodyFont": "PLUS_JAKARTA_SANS",
+  "colors": {
+    "primary": "#4a6545",
+    "on_primary": "#ffffff",
+    "primary_container": "#a8c69f",
+    "on_primary_container": "#395334",
+    "secondary": "#7b5455",
+    "on_secondary": "#ffffff",
+    "secondary_container": "#fecbcb",
+    "on_secondary_container": "#7a5354",
+    "background": "#f9f9f9",
+    "on_background": "#1a1c1c",
+    "surface": "#f9f9f9",
+    "surface_container_lowest": "#ffffff",
+    "surface_container_low": "#f3f3f4",
+    "surface_container": "#eeeeee",
+    "surface_container_high": "#e8e8e8",
+    "surface_container_highest": "#e2e2e2",
+    "on_surface": "#1a1c1c",
+    "on_surface_variant": "#434840",
+    "outline": "#73796f",
+    "outline_variant": "#c3c8bd",
+    "error": "#ba1a1a"
+  },
+  "typography": {
+    "headline_xl": { "fontFamily": "Newsreader", "fontSize": "64px", "fontWeight": "600", "lineHeight": "1.1", "letterSpacing": "-0.02em" },
+    "headline_lg": { "fontFamily": "Newsreader", "fontSize": "48px", "fontWeight": "500", "lineHeight": "1.2", "letterSpacing": "-0.01em" },
+    "headline_md": { "fontFamily": "Newsreader", "fontSize": "32px", "fontWeight": "500", "lineHeight": "1.3" },
+    "body_lg": { "fontFamily": "Plus Jakarta Sans", "fontSize": "18px", "fontWeight": "400", "lineHeight": "1.6" },
+    "body_md": { "fontFamily": "Plus Jakarta Sans", "fontSize": "16px", "fontWeight": "400", "lineHeight": "1.5" },
+    "label_bold": { "fontFamily": "Plus Jakarta Sans", "fontSize": "14px", "fontWeight": "700", "lineHeight": "1.2", "letterSpacing": "0.05em" },
+    "button": { "fontFamily": "Plus Jakarta Sans", "fontSize": "16px", "fontWeight": "600", "lineHeight": "1" }
+  },
+  "rounded": { "sm": "0.25rem", "DEFAULT": "0.5rem", "md": "0.75rem", "lg": "1rem", "xl": "1.5rem", "full": "9999px" },
+  "spacing": { "unit": "4px", "xs": "4px", "sm": "8px", "md": "16px", "lg": "24px", "xl": "48px", "gutter": "24px", "margin_page": "64px" },
+  "screens": [
+    { "id": "3ccb1674dc60435db1e0f675525cf184", "width": 1280, "height": 2156 },
+    { "id": "3cdc22e726c04f52af22f6e10c5b071a", "width": 1280, "height": 1873 },
+    { "id": "e52e5300fe6b4a79b5cd2cf6622d50a9", "width": 1280, "height": 1591 },
+    { "id": "fc25711633c14a4cab860aeea25d823f", "width": 1280, "height": 3978 }
+  ]
+}
